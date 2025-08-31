@@ -1,0 +1,6 @@
+bottle
+six
+pyserial
+requests
+configparser
+mock
